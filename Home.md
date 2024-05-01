@@ -19,8 +19,8 @@ Event Planner - e-commerce web application, where can you where can you make a j
 * [React Framework(for frontend)](https://react.dev/)
 
 ## Development team.
-1. Podkolzin M. – Project manager, developer, designer
-2. Parusov P. – Developer
-3. Vasiliev L. – Analyst
+1. **Podkolzin M.** – Project manager, developer, designer
+2. **Parusov P.** – Developer
+3. **Vasiliev L.** – Analyst
 4. Orekhov D. – Designer, tester
-5. Krivaksin N. – Technical writer
+5. **Krivaksin N.** – Technical writer
