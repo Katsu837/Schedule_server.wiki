@@ -14,9 +14,9 @@ Event Planner - e-commerce web application, where can you where can you make a j
 * Event Search
 
 ## What technologies we used?
-[PostgreSQL](https://www.postgresql.org/about/)
-[Express JS(for backend)](https://expressjs.com/ru/)
-[React Framework(for frontend)](https://react.dev/)
+* [PostgreSQL](https://www.postgresql.org/about/)
+* [Express JS(for backend)](https://expressjs.com/ru/)
+* [React Framework(for frontend)](https://react.dev/)
 
 ## Development team.
 1. Podkolzin M. – Project manager, developer, designer
