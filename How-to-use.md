@@ -27,3 +27,5 @@ Required data for registering an account:
 Also, important part is the personal data, which can be acessed in Profile page. There are shown such information as firstname, lastname, username, role, etc. Also the `Log out` button is present.
 
 ## Schedule(Main page)
+
+On the main page, you can add new events, manage them, add friends, create a joint schedule, search for events and much more.
