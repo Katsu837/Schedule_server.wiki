@@ -2,10 +2,10 @@
 
 ## Contents
 
-1. **[Welcome page]()**
-2. **[Authentication]()**
-3. **[Profile]()**
-4. **[Schedule(Main page)]()**
+1. **[Welcome page](https://github.com/Katsu837/Schedule_server/wiki/How-to-use#welcome-page)**
+2. **[Authentication](https://github.com/Katsu837/Schedule_server/wiki/How-to-use#authentication)**
+3. **[Profile](https://github.com/Katsu837/Schedule_server/wiki/How-to-use#profile)**
+4. **[Schedule(Main page)](https://github.com/Katsu837/Schedule_server/wiki/How-to-use#schedulemain-page)**
 
 ## Welcome page
 
